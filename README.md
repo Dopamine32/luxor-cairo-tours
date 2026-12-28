@@ -29,3 +29,7 @@ Replace each file with your own licensed photo using the same filename
 `khan.webp`). Then update or remove the corresponding source link in
 `index.html` and publish the changes. An illustration appears if a photo fails
 to load.
+
+## Appearance
+
+The catalogue uses a dark theme by default. Theme colors are defined in the CSS variables at the top of `index.html`. The QR points to the same Pages URL.
