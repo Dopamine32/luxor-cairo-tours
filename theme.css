@@ -51,3 +51,58 @@
 .hero-art img{display:block;width:100%;height:auto;aspect-ratio:1.8/1;object-fit:cover;object-position:center;border-radius:18px}
 .hero-art figcaption{margin-top:6px;color:#b7ccc6;font-size:11px;line-height:1.5;text-align:end}
 .hero-art figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* Nile sunset backdrop */
+body{
+  background:#10272b;
+  isolation:isolate;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background-image:linear-gradient(180deg,rgba(10,34,39,.46) 0%,rgba(10,34,39,.64) 38%,rgba(10,28,32,.90) 100%),url("photos/nile-background.webp");
+  background-size:cover;
+  background-position:center top;
+  background-repeat:no-repeat;
+}
+header,footer{background:rgba(22,41,46,.92)}
+.hero{
+  background:linear-gradient(90deg,rgba(10,31,36,.60),rgba(10,31,36,.13));
+  border-bottom:1px solid rgba(228,182,94,.28);
+}
+.hero-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  min-height:350px;
+  gap:14px;
+  padding-block:42px 22px;
+}
+.hero-inner > div:first-child{max-width:680px}
+.hero h1,.hero p,.hero .eyebrow,.hero-link{text-shadow:0 2px 12px rgba(3,17,20,.65)}
+.hero-credit{align-self:flex-end;color:#c8d9d3;font-size:11px;line-height:1.5}
+.hero-credit a{text-underline-offset:2px}
+.card,.booking-panel{background:rgba(25,42,47,.96)}
+.note,.detail-note{background:rgba(34,51,55,.96)}
+@media(max-width:600px){
+  body::before{
+    background-image:linear-gradient(180deg,rgba(10,34,39,.44) 0%,rgba(10,34,39,.67) 38%,rgba(10,28,32,.91) 100%),url("photos/nile-background-mobile.webp");
+  }
+  .hero{background:linear-gradient(90deg,rgba(10,31,36,.20),rgba(10,31,36,.08))}
+  .hero-inner{min-height:270px;padding-block:26px 14px;gap:12px}
+}
+
+@media(min-width:761px){
+  .hero{
+    background-color:#10272b;
+    background-image:linear-gradient(90deg,#10272b 0%,#10272b 28%,rgba(16,39,43,.72) 35%,rgba(16,39,43,.42) 46%,rgba(16,39,43,.18) 72%,rgba(16,39,43,.28) 100%),url("photos/nile-background.webp");
+    background-size:cover,72% auto;
+    background-position:center,right 46%;
+    background-repeat:no-repeat;
+  }
+  .hero-inner > div:first-child{max-width:620px}
+}

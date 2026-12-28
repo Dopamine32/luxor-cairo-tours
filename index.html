@@ -32,10 +32,7 @@
         <p id="hero-copy">Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.</p>
         <a class="hero-link" href="#experiences" id="hero-link">Explore the trips ↓</a>
       </div>
-      <figure class="hero-art">
-        <img id="hero-photo" src="photos/nile-hero.webp" alt="Sunset over the Nile in Cairo" width="960" height="639" fetchpriority="high">
-        <figcaption><span id="hero-credit-label">Photo</span> <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_the_Nile.jpg" target="_blank" rel="noopener noreferrer">Amkwi2014</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span id="hero-crop-label">Cropped for display</span></figcaption>
-      </figure>
+      <div class="hero-credit"><span id="hero-credit-label">Photo</span> <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_the_Nile.jpg" target="_blank" rel="noopener noreferrer">Amkwi2014</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span id="hero-crop-label">Blurred background</span></div>
     </div>
   </section>
   <main class="wrap" id="experiences">
@@ -96,9 +93,9 @@
       document.documentElement.lang=lang;
       document.documentElement.dir=lang==="ar"?"rtl":"ltr";
       document.title=l.brand;
-      document.getElementById("hero-photo").alt=lang==="ar"?"غروب الشمس على النيل في القاهرة":"Sunset over the Nile in Cairo";
+
       document.getElementById("hero-credit-label").textContent=lang==="ar"?"تصوير":"Photo";
-      document.getElementById("hero-crop-label").textContent=lang==="ar"?"مقتصة للعرض":"Cropped for display";
+      document.getElementById("hero-crop-label").textContent=lang==="ar"?"خلفية مموهة":"Blurred background";
       const ids={"brand":"brand","eyebrow":"eyebrow","hero-title":"title","hero-copy":"copy","hero-link":"link","section-title":"section","section-copy":"sub","count":"count","note":"note","footer-text":"footer"};
       Object.entries(ids).forEach(([id,key])=>document.getElementById(id).textContent=l[key]);
       ["en","ar"].forEach(k=>document.getElementById(k).setAttribute("aria-pressed",String(k===lang)));

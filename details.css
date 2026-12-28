@@ -66,3 +66,8 @@ dialog::backdrop{background:#000c}
  .detail-main{padding-top:15px}
 }
 @media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
+
+.detail-main{background:rgba(16,28,32,.86);border-radius:16px;padding-inline:22px;margin-block:18px}
+@media(max-width:760px){
+ .detail-main{padding-inline:12px;margin-block:10px}
+}

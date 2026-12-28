@@ -51,4 +51,4 @@ require permission from their respective rights holders for commercial reuse.
 
 ## Homepage photograph
 
-The homepage sunset photograph is by [Amkwi2014](https://commons.wikimedia.org/wiki/File:Sunset_over_the_Nile.jpg), licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). It has been converted to WebP and is cropped to fit the homepage display. The photograph and its adapted display remain under CC BY-SA 3.0. Attribution is shown beneath the image.
+The site background photograph is by [Amkwi2014](https://commons.wikimedia.org/wiki/File:Sunset_over_the_Nile.jpg), licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). It has been converted to WebP, cropped and blurred for desktop and mobile backgrounds. The photograph and its adaptations remain under CC BY-SA 3.0. Attribution is shown in the homepage hero.
