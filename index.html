@@ -38,6 +38,8 @@
     .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 10px #253f3710}
     .art{background:#ead8af;overflow:hidden}
     .art svg{width:100%;height:auto;display:block}
+    .art img{width:100%;aspect-ratio:2/1;object-fit:cover;display:block}
+    .photo-credit{font-size:12px;color:var(--muted);margin:0 0 13px;text-decoration:underline;text-underline-offset:2px}
     .card-body{padding:19px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
     .place{font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.045em;margin-bottom:7px}
     h3{font-size:clamp(20px,2.3vw,25px);line-height:1.2;letter-spacing:-.025em;margin:0 0 9px}
@@ -118,9 +120,10 @@
     }
     const hero = '<svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="heroSky" x2="0" y2="1"><stop stop-color="#45878a"/><stop offset="1" stop-color="#e8c584"/></linearGradient></defs><rect width="480" height="240" rx="18" fill="url(#heroSky)"/>'+palette.sun+palette.desert+palette.pyramids+'<path d="M0 203q115-32 230-5t250-22v64H0Z" fill="#367b83"/><path d="M0 220q105-22 217 0t263-18" stroke="#9ac9bc" stroke-width="3" fill="none"/><g transform="translate(270 96) scale(.52)">'+palette.boat+'</g></svg>';
     document.getElementById("hero-art").innerHTML = hero;
+    const photoSources = {fayoum:52150,dinner:11735,felucca:25053,quad:349046,camel:349046,khan:388872};
     const labels = {
-      en:{brand:"Cairo & Giza Tours",eyebrow:"Explore Egypt",title:"Discover Cairo & Giza",copy:"Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.",link:"Explore the trips ↓",section:"Choose an experience",sub:"Trips in and around Cairo and Giza",count:"6 experiences",book:"Book on WhatsApp",note:"Trips start in Cairo or Giza. Please contact us for prices, availability, meeting points and what is included. Travel from Luxor is not included in this listing.",footer:"Cairo & Giza Tours · Enquiries on WhatsApp"},
-      ar:{brand:"رحلات القاهرة والجيزة",eyebrow:"اكتشف مصر",title:"اكتشف القاهرة والجيزة",copy:"ست تجارب في القاهرة والجيزة. اختار رحلتك وتواصل معنا مباشرة عبر واتساب.",link:"استعرض الرحلات ↓",section:"اختار تجربتك",sub:"رحلات في القاهرة والجيزة وما حولهما",count:"٦ تجارب",book:"احجز عبر واتساب",note:"تبدأ الرحلات من القاهرة أو الجيزة. تواصل لمعرفة الأسعار والتوافر ونقاط الالتقاء وما يشمله البرنامج. لا يشمل هذا العرض السفر من الأقصر.",footer:"رحلات القاهرة والجيزة · للاستفسار عبر واتساب"}
+      en:{brand:"Cairo & Giza Tours",eyebrow:"Explore Egypt",title:"Discover Cairo & Giza",copy:"Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.",link:"Explore the trips ↓",section:"Choose an experience",sub:"Trips in and around Cairo and Giza",count:"6 experiences",book:"Book on WhatsApp",photo:"Photo source: GetYourGuide",note:"Trips start in Cairo or Giza. Please contact us for prices, availability, meeting points and what is included. Travel from Luxor is not included in this listing.",footer:"Cairo & Giza Tours · Enquiries on WhatsApp"},
+      ar:{brand:"رحلات القاهرة والجيزة",eyebrow:"اكتشف مصر",title:"اكتشف القاهرة والجيزة",copy:"ست تجارب في القاهرة والجيزة. اختار رحلتك وتواصل معنا مباشرة عبر واتساب.",link:"استعرض الرحلات ↓",section:"اختار تجربتك",sub:"رحلات في القاهرة والجيزة وما حولهما",count:"٦ تجارب",book:"احجز عبر واتساب",photo:"مصدر الصورة: GetYourGuide",note:"تبدأ الرحلات من القاهرة أو الجيزة. تواصل لمعرفة الأسعار والتوافر ونقاط الالتقاء وما يشمله البرنامج. لا يشمل هذا العرض السفر من الأقصر.",footer:"رحلات القاهرة والجيزة · للاستفسار عبر واتساب"}
     };
     const waIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.8a8.5 8.5 0 1 1 15.9-4.2Z"/><path d="M8.5 7.6c.5-.4 1.1-.1 1.3.4l.8 1.8c.2.4-.1.8-.7 1.3.7 1.4 1.8 2.5 3.3 3.1.5-.6.9-1.1 1.4-.8l1.8.8c.5.2.7.6.4 1.2-.5 1.2-1.8 1.4-2.8 1.1-3.3-.9-6.5-3.9-7.2-6.7-.3-1.1.5-2 1.7-2.2Z"/></svg>';
     function bookingUrl(trip,lang) {
@@ -138,8 +141,11 @@
       ["en","ar"].forEach(k=>document.getElementById(k).setAttribute("aria-pressed",String(k===lang)));
       document.getElementById("cards").innerHTML=trips.map((t,i)=>{
         const [title,place,desc]=t[lang];
-        return '<article class="card"><div class="art">'+scene(t.id)+'</div><div class="card-body"><div class="place">'+place+'</div><h3>'+title+'</h3><p>'+desc+'</p><a class="book" target="_blank" rel="noopener noreferrer" href="'+bookingUrl(t,lang)+'" aria-label="'+l.book+' — '+title+'">'+waIcon+l.book+'</a></div></article>';
+        return '<article class="card"><div class="art"><img src="photos/'+t.id+'.webp" alt="" data-scene="'+t.id+'" '+(i<3?'loading="eager"':'loading="lazy"')+' decoding="async"></div><div class="card-body"><div class="place">'+place+'</div><h3>'+title+'</h3><p>'+desc+'</p><a class="photo-credit" target="_blank" rel="noopener noreferrer" href="https://www.getyourguide.com/-t'+photoSources[t.id]+'/">'+l.photo+'</a><a class="book" target="_blank" rel="noopener noreferrer" href="'+bookingUrl(t,lang)+'" aria-label="'+l.book+' — '+title+'">'+waIcon+l.book+'</a></div></article>';
       }).join("");
+      document.querySelectorAll(".art img").forEach(img => {
+        img.addEventListener("error", () => { img.parentElement.innerHTML=scene(img.dataset.scene); }, {once:true});
+      });
     }
     document.getElementById("en").addEventListener("click",()=>render("en"));
     document.getElementById("ar").addEventListener("click",()=>render("ar"));
