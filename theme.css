@@ -106,3 +106,21 @@ header,footer{background:rgba(22,41,46,.92)}
   }
   .hero-inner > div:first-child{max-width:620px}
 }
+
+footer{padding:0}
+.contact-panel{padding-block:28px 24px}
+.contact-panel h2{font-size:clamp(23px,3vw,32px);color:var(--ink)}
+.contact-panel p{margin:5px 0 16px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:740px}
+.contact-card{border:1px solid var(--line);border-radius:14px;background:#1a2d32;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:11px}
+.contact-number{font-size:clamp(19px,2.2vw,25px);font-weight:700;letter-spacing:.015em;color:#fff4df}
+.contact-actions{display:flex;flex-wrap:wrap;gap:8px}
+.contact-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 16px;border-radius:9px;font-size:15px;font-weight:650;text-decoration:none}
+.contact-wa{background:#246c68;color:white}
+.contact-call{border:1px solid #647e7a;color:#e6eee9}
+.contact-actions a:hover{filter:brightness(1.18);text-decoration:underline}
+.footer-brand{border-top:1px solid var(--line);padding-block:13px;color:var(--muted);font-size:13px}
+@media(max-width:600px){
+ .contact-grid{grid-template-columns:1fr}
+ .contact-panel{padding-block:22px 18px}
+}
