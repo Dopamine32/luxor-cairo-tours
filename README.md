@@ -33,3 +33,18 @@ to load.
 ## Appearance
 
 The catalogue uses a dark theme by default. Theme colors are defined in the CSS variables at the top of `index.html`. The QR points to the same Pages URL.
+
+## Trip detail pages
+
+Each catalogue card opens a separate page in `trips/`. The pages contain a
+photo gallery, trip description, highlights, what to expect, practical notes
+and a WhatsApp enquiry link. The language choice is shared across pages on
+the same browser. The pages also work as direct links.
+
+Edit the corresponding HTML file in `trips/` to update a detail page. Bilingual
+text is stored in the `data-en` and `data-ar` attributes. Shared styling is in
+`theme.css` and `details.css`. Gallery and language controls are in
+`detail.js`. Each gallery uses the main photo and two additional WebP files
+from `photos/`. Confirm the itinerary and arrangements with the operator
+before making specific promises to customers. The temporary photos still
+require permission from their respective rights holders for commercial reuse.
