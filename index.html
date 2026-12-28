@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123e43">
+  <meta name="description" content="Explore six Cairo and Giza experiences. View tours in English or Arabic and enquire on WhatsApp.">
+  <title>Cairo &amp; Giza Tours</title>
+  <style>
+    :root{--ink:#17383b;--deep:#123e43;--teal:#146568;--sand:#f7f1e5;--paper:#fffdf8;--gold:#d2a04c;--muted:#506467;--line:#ded9cb}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--sand);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55}
+    html{scroll-behavior:smooth}
+    a{color:inherit}
+    button,a{ -webkit-tap-highlight-color:transparent}
+    button:focus-visible,a:focus-visible{outline:3px solid #b66b19;outline-offset:4px}
+    .wrap{width:min(1140px,calc(100% - 40px));margin-inline:auto}
+    header{background:var(--paper);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:750;font-size:clamp(16px,2.5vw,22px);line-height:1.2}
+    .mark{width:42px;height:42px;flex:none}
+    .language{display:flex;gap:3px;border:1px solid var(--line);padding:3px;border-radius:30px;background:#f4eee1}
+    .language button{border:0;background:transparent;color:var(--ink);padding:7px 13px;border-radius:24px;font:inherit;font-size:14px;cursor:pointer}
+    .language button[aria-pressed="true"]{background:var(--deep);color:white}
+    .hero{overflow:hidden;background:var(--deep);color:#fffdf5}
+    .hero-inner{min-height:330px;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:22px;padding-block:30px}
+    .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:#f3cc82}
+    h1{font-size:clamp(35px,5.4vw,66px);line-height:1.08;letter-spacing:-.045em;margin:12px 0 15px;font-weight:750}
+    .hero p{color:#e2efea;font-size:clamp(16px,2vw,20px);max-width:510px;margin:0 0 19px}
+    .hero-link{display:inline-flex;align-items:center;gap:8px;color:#f6d38e;text-decoration:none;font-weight:650}
+    .hero-art svg{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 20px #092c3044)}
+    main{padding-block:34px 50px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-bottom:20px}
+    h2{font-size:clamp(26px,3.4vw,39px);letter-spacing:-.035em;line-height:1.2;margin:0}
+    .section-head p{margin:5px 0 0;color:var(--muted)}
+    .count{font-size:13px;font-weight:700;color:var(--teal);border:1px solid #a7bbb4;border-radius:30px;padding:6px 12px;white-space:nowrap}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 10px #253f3710}
+    .art{background:#ead8af;overflow:hidden}
+    .art svg{width:100%;height:auto;display:block}
+    .card-body{padding:19px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+    .place{font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.045em;margin-bottom:7px}
+    h3{font-size:clamp(20px,2.3vw,25px);line-height:1.2;letter-spacing:-.025em;margin:0 0 9px}
+    .card p{font-size:15px;color:var(--muted);margin:0 0 19px}
+    .book{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:11px 12px;border-radius:10px;text-decoration:none;background:var(--teal);color:white;font-weight:700;font-size:15px;min-height:46px}
+    .book:hover{background:var(--deep)}
+    .book svg{width:20px;height:20px;flex:none}
+    .note{margin-top:24px;border-inline-start:4px solid var(--gold);padding:12px 16px;background:#efe5d1;border-radius:6px;color:var(--ink);font-size:15px}
+    footer{border-top:1px solid var(--line);background:var(--paper);color:var(--muted);padding:19px 0;font-size:13px}
+    [dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{letter-spacing:0}
+    [dir="rtl"] .eyebrow,[dir="rtl"] .place{letter-spacing:0}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-inner{min-height:270px}}
+    @media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{min-height:64px}.mark{width:34px;height:34px}.language button{padding:6px 10px}.hero-inner{grid-template-columns:1fr;gap:12px;padding-block:24px}.hero-art{max-width:380px;margin:auto;width:100%}.hero p{margin-bottom:10px}.grid{grid-template-columns:1fr;gap:15px}.card-body{padding:16px}.section-head{align-items:start}main{padding-block:24px 34px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#123e43"/><circle cx="31" cy="14" r="6" fill="#e4b65e"/><path d="M5 32 19 13 34 32Z" fill="#e4b65e"/><path d="m19 13 15 19H22Z" fill="#b77c35"/><path d="M5 36q7-4 14 0t14 0 11 0M5 41q7-4 14 0t14 0 11 0" fill="none" stroke="#93c8c0" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span id="brand">Cairo &amp; Giza Tours</span>
+      </div>
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" id="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" id="ar" lang="ar" aria-pressed="false">العربية</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow" id="eyebrow">Explore Egypt</div>
+        <h1 id="hero-title">Discover Cairo &amp; Giza</h1>
+        <p id="hero-copy">Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.</p>
+        <a class="hero-link" href="#experiences" id="hero-link">Explore the trips ↓</a>
+      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+    </div>
+  </section>
+  <main class="wrap" id="experiences">
+    <div class="section-head">
+      <div><h2 id="section-title">Choose an experience</h2><p id="section-copy">Trips in and around Cairo and Giza</p></div>
+      <span class="count" id="count">6 experiences</span>
+    </div>
+    <div class="grid" id="cards"></div>
+    <div class="note" id="note">Trips start in Cairo or Giza. Please contact us for prices, availability, meeting points and what is included. Travel from Luxor is not included in this listing.</div>
+    <noscript><p>Please enable JavaScript to view the trips. للتعرف على الرحلات، يرجى تفعيل جافاسكربت.</p></noscript>
+  </main>
+  <footer><div class="wrap" id="footer-text">Cairo &amp; Giza Tours · Enquiries on WhatsApp</div></footer>
+  <script>
+    const trips = [
+      {id:"fayoum", en:["Fayoum Day Trip","Fayoum","Explore the natural landscapes of Fayoum on a day trip from Cairo. Ask about the route and available stops when booking."],ar:["جولة الفيوم","الفيوم","اكتشف المناظر الطبيعية في الفيوم في رحلة يومية من القاهرة. اسأل عن المسار والمحطات المتاحة عند الحجز."]},
+      {id:"dinner", en:["Nile Dinner Cruise","Cairo · Nile","Enjoy dinner on a Nile cruise in Cairo with live entertainment. Ask about show times and the available dinner options."],ar:["رحلة عشاء على النيل مع الترفيه","القاهرة · النيل","استمتع بالعشاء على متن مركب في النيل بالقاهرة مع عروض ترفيهية حية. اسأل عن مواعيد العروض وخيارات العشاء المتاحة."]},
+      {id:"felucca", en:["Nile Felucca Ride","Cairo · Nile","Take a peaceful sail on a traditional Egyptian felucca on the Nile in Cairo. Enquire about sailing times and the meeting point."],ar:["فلوكة النيل","القاهرة · النيل","استمتع بإبحار هادئ على متن فلوكة مصرية تقليدية في نيل القاهرة. تواصل لمعرفة مواعيد الإبحار ونقطة الالتقاء."]},
+      {id:"quad", en:["Giza Quad Bike Safari","Giza","Ride a quad bike in the desert area of Giza. Ask about the route, safety arrangements and available times before booking."],ar:["سفاري الكواد بايك في الجيزة","الجيزة","جرّب قيادة دراجة رباعية في المنطقة الصحراوية بالجيزة. اسأل عن المسار وترتيبات السلامة والمواعيد قبل الحجز."]},
+      {id:"camel", en:["Camel Ride at Giza","Giza","Experience a camel ride in the Giza pyramids area. Ask about the route, photo stops and meeting arrangements."],ar:["ركوب الجمال في الجيزة","الجيزة","استمتع بتجربة ركوب الجمال في منطقة أهرامات الجيزة. اسأل عن المسار وأماكن التصوير وترتيبات الالتقاء."]},
+      {id:"khan", en:["Khan El Khalili Bazaar Tour","Old Cairo","Explore the historic Khan El Khalili bazaar, with its lanes of shops and traditional crafts. Ask about the walking route and meeting point."],ar:["جولة خان الخليلي","القاهرة القديمة","استكشف سوق خان الخليلي التاريخي بأزقته ومحلاته ومشغولاته التقليدية. اسأل عن مسار الجولة ونقطة الالتقاء."]}
+    ];
+    const palette = {
+      sky:'<rect width="480" height="240" fill="url(#sky)"/>',
+      sun:'<circle cx="363" cy="51" r="27" fill="#f7d690"/>',
+      desert:'<path d="M0 154Q80 112 171 151T329 144T480 137V240H0Z" fill="#c99750"/><path d="M0 180Q120 135 246 177T480 153V240H0Z" fill="#e3b96e"/><path d="M0 212Q110 172 231 210T480 186V240H0Z" fill="#f0d092"/>',
+      pyramids:'<path d="M70 162 163 47 255 162Z" fill="#dfaf63" stroke="#a77035" stroke-width="2"/><path d="m163 47 92 115h-76Z" fill="#b77e39"/><path d="m228 165 61-77 68 77Z" fill="#e9c47a" stroke="#a77035" stroke-width="2"/><path d="m289 88 68 77h-57Z" fill="#b77e39"/>',
+      river:'<path d="M0 146Q95 125 190 144T380 138T480 140V240H0Z" fill="#468e94"/><path d="M0 183q62-12 130 0t130 0 120 0 100 0M17 214q58-10 111 0t110 0 110 0 115 0" fill="none" stroke="#a6d1c6" stroke-width="3" opacity=".8"/>',
+      city:'<path d="M0 144V99h27V83h18v22h30V91h28v30h31V82h15v-25h7v25h15v44h22V99h30v32h32V91h31v21h24V82h9V64h6v18h11v38h31V97h25v25h32V89h30v43h26V99h25v45Z" fill="#6f8a82"/>',
+      boat:'<path d="M104 174h260l-28 23H133Z" fill="#724a31" stroke="#523c2b" stroke-width="2"/><path d="M238 55v119" stroke="#694a34" stroke-width="5"/><path d="M230 65 128 160h102Z" fill="#fff2d5" stroke="#b69561" stroke-width="2"/><path d="m245 74 79 84h-79Z" fill="#e8c68b" stroke="#b69561" stroke-width="2"/>'
+    };
+    function scene(id) {
+      let s = palette.sky + palette.sun;
+      if(id==="fayoum") s += '<path d="M0 125 65 76 108 103 170 64 245 118 307 87 395 126 480 93V240H0Z" fill="#b98553"/><path d="M0 139Q91 100 188 138T380 124T480 132V240H0Z" fill="#e2b876"/><path d="M0 168Q104 145 213 170T480 147V240H0Z" fill="#568e91"/><path d="M0 211q90-26 173 0t170 0 137-10v39H0Z" fill="#dfb66e"/><path d="M35 182q43-7 85 0m156 12q55-8 112-2" stroke="#b9d7c9" stroke-width="3" fill="none"/>';
+      if(id==="felucca") s += palette.city + palette.river + palette.boat;
+      if(id==="dinner") s += '<circle cx="363" cy="51" r="19" fill="#fff0c0"/>' + palette.city + palette.river + '<path d="M69 174h339l-35 29H104Z" fill="#694932"/><path d="M115 137h239v37H115Z" fill="#e0b478" stroke="#805936" stroke-width="3"/><path d="M105 136h261l-21-13H126Z" fill="#784b33"/><g fill="#fff0a9" stroke="#8a643e" stroke-width="2">'+Array.from({length:8},(_,i)=>'<rect x="'+(124+i*28)+'" y="145" width="17" height="19" rx="3"/>').join('')+'</g><path d="M120 119q116 18 230 0" fill="none" stroke="#775a3a" stroke-width="2"/>';
+      if(id==="quad") s += palette.desert + palette.pyramids + '<g transform="translate(153 153)"><path d="m0 24 19-20 63 2 26 22-10 11H9Z" fill="#226366" stroke="#17383b" stroke-width="3"/><path d="m21 7 15-10h27l14 10m-1-4 9-14 14-2" fill="none" stroke="#17383b" stroke-width="5" stroke-linecap="round"/><g fill="#263b3b" stroke="#101e20" stroke-width="3"><circle cx="20" cy="37" r="15"/><circle cx="87" cy="37" r="15"/></g><g fill="#b7b7a0"><circle cx="20" cy="37" r="6"/><circle cx="87" cy="37" r="6"/></g></g>';
+      if(id==="camel") s += palette.desert + palette.pyramids + '<g transform="translate(238 145)" fill="#97612d" stroke="#714820" stroke-width="2" stroke-linejoin="round"><path d="M0 23q10-12 25-10 10-22 23-6 10-8 20 4l10-1 9-21 10-9 14 3 3 8-14 4-8 30-14 9-58 3Z"/><path d="m17 31-4 26h5l9-23m29-1 7 25h5l-2-30m-40 5 5 22h5l-2-24m37-1 10 25h5l-6-29"/><path d="M29 10q15 8 32 0l-5 13H32Z" fill="#24696a"/></g>';
+      if(id==="khan") s += '<path d="M0 0h147l20 240H0Z" fill="#bd8c57"/><path d="M480 0H335l-22 240h167Z" fill="#c69b65"/><path d="m147 0 93 94 95-94" fill="#e4bd7a"/><path d="M165 240 225 100h33l55 140Z" fill="#e8c993"/><path d="M192 147v-34q0-24 48-50 48 26 48 50v34h-17v-32q0-20-31-38-31 18-31 38v32Z" fill="#ad7946"/><g fill="#65472e"><path d="M15 185v-65q0-23 25-40 25 17 25 40v65Z"/><path d="M80 198v-68q0-19 20-34 20 15 20 34v68Z"/><path d="M360 198v-68q0-19 20-34 20 15 20 34v68Z"/><path d="M415 185v-65q0-23 25-40 25 17 25 40v65Z"/></g><path d="M0 63q240 86 480 0" fill="none" stroke="#664a32" stroke-width="3"/><g fill="#f7d484">'+Array.from({length:11},(_,i)=>'<circle cx="'+(20+i*44)+'" cy="'+(71+35*Math.sin(i*Math.PI/10))+'" r="5"/>').join('')+'</g>';
+      return ('<svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#91beb8"/><stop offset="1" stop-color="#f5dfb1"/></linearGradient></defs>'+s+'</svg>').replaceAll('id="sky"','id="sky-'+id+'"').replaceAll('url(#sky)','url(#sky-'+id+')');
+    }
+    const hero = '<svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="heroSky" x2="0" y2="1"><stop stop-color="#45878a"/><stop offset="1" stop-color="#e8c584"/></linearGradient></defs><rect width="480" height="240" rx="18" fill="url(#heroSky)"/>'+palette.sun+palette.desert+palette.pyramids+'<path d="M0 203q115-32 230-5t250-22v64H0Z" fill="#367b83"/><path d="M0 220q105-22 217 0t263-18" stroke="#9ac9bc" stroke-width="3" fill="none"/><g transform="translate(270 96) scale(.52)">'+palette.boat+'</g></svg>';
+    document.getElementById("hero-art").innerHTML = hero;
+    const labels = {
+      en:{brand:"Cairo & Giza Tours",eyebrow:"Explore Egypt",title:"Discover Cairo & Giza",copy:"Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.",link:"Explore the trips ↓",section:"Choose an experience",sub:"Trips in and around Cairo and Giza",count:"6 experiences",book:"Book on WhatsApp",note:"Trips start in Cairo or Giza. Please contact us for prices, availability, meeting points and what is included. Travel from Luxor is not included in this listing.",footer:"Cairo & Giza Tours · Enquiries on WhatsApp"},
+      ar:{brand:"رحلات القاهرة والجيزة",eyebrow:"اكتشف مصر",title:"اكتشف القاهرة والجيزة",copy:"ست تجارب في القاهرة والجيزة. اختار رحلتك وتواصل معنا مباشرة عبر واتساب.",link:"استعرض الرحلات ↓",section:"اختار تجربتك",sub:"رحلات في القاهرة والجيزة وما حولهما",count:"٦ تجارب",book:"احجز عبر واتساب",note:"تبدأ الرحلات من القاهرة أو الجيزة. تواصل لمعرفة الأسعار والتوافر ونقاط الالتقاء وما يشمله البرنامج. لا يشمل هذا العرض السفر من الأقصر.",footer:"رحلات القاهرة والجيزة · للاستفسار عبر واتساب"}
+    };
+    const waIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.8a8.5 8.5 0 1 1 15.9-4.2Z"/><path d="M8.5 7.6c.5-.4 1.1-.1 1.3.4l.8 1.8c.2.4-.1.8-.7 1.3.7 1.4 1.8 2.5 3.3 3.1.5-.6.9-1.1 1.4-.8l1.8.8c.5.2.7.6.4 1.2-.5 1.2-1.8 1.4-2.8 1.1-3.3-.9-6.5-3.9-7.2-6.7-.3-1.1.5-2 1.7-2.2Z"/></svg>';
+    function bookingUrl(trip,lang) {
+      const name = trip[lang][0];
+      const message = lang==="ar" ? "مرحبًا، أود الاستفسار عن "+name+".\nتاريخ الرحلة: \nعدد الأشخاص: \nمكان الإقامة في القاهرة أو الجيزة: " : "Hello, I would like to enquire about "+name+".\nDate: \nNumber of guests: \nHotel or meeting area in Cairo/Giza: ";
+      return "https://wa.me/201155321856?text="+encodeURIComponent(message);
+    }
+    function render(lang) {
+      const l=labels[lang];
+      document.documentElement.lang=lang;
+      document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+      document.title=l.brand;
+      const ids={"brand":"brand","eyebrow":"eyebrow","hero-title":"title","hero-copy":"copy","hero-link":"link","section-title":"section","section-copy":"sub","count":"count","note":"note","footer-text":"footer"};
+      Object.entries(ids).forEach(([id,key])=>document.getElementById(id).textContent=l[key]);
+      ["en","ar"].forEach(k=>document.getElementById(k).setAttribute("aria-pressed",String(k===lang)));
+      document.getElementById("cards").innerHTML=trips.map((t,i)=>{
+        const [title,place,desc]=t[lang];
+        return '<article class="card"><div class="art">'+scene(t.id)+'</div><div class="card-body"><div class="place">'+place+'</div><h3>'+title+'</h3><p>'+desc+'</p><a class="book" target="_blank" rel="noopener noreferrer" href="'+bookingUrl(t,lang)+'" aria-label="'+l.book+' — '+title+'">'+waIcon+l.book+'</a></div></article>';
+      }).join("");
+    }
+    document.getElementById("en").addEventListener("click",()=>render("en"));
+    document.getElementById("ar").addEventListener("click",()=>render("ar"));
+    render("en");
+  </script>
+</body>
+</html>
