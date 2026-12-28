@@ -32,7 +32,10 @@
         <p id="hero-copy">Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.</p>
         <a class="hero-link" href="#experiences" id="hero-link">Explore the trips ↓</a>
       </div>
-      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+      <figure class="hero-art">
+        <img id="hero-photo" src="photos/nile-hero.webp" alt="Sunset over the Nile in Cairo" width="960" height="639" fetchpriority="high">
+        <figcaption><span id="hero-credit-label">Photo</span> <a href="https://commons.wikimedia.org/wiki/File:Sunset_over_the_Nile.jpg" target="_blank" rel="noopener noreferrer">Amkwi2014</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span id="hero-crop-label">Cropped for display</span></figcaption>
+      </figure>
     </div>
   </section>
   <main class="wrap" id="experiences">
@@ -73,8 +76,6 @@
       if(id==="khan") s += '<path d="M0 0h147l20 240H0Z" fill="#bd8c57"/><path d="M480 0H335l-22 240h167Z" fill="#c69b65"/><path d="m147 0 93 94 95-94" fill="#e4bd7a"/><path d="M165 240 225 100h33l55 140Z" fill="#e8c993"/><path d="M192 147v-34q0-24 48-50 48 26 48 50v34h-17v-32q0-20-31-38-31 18-31 38v32Z" fill="#ad7946"/><g fill="#65472e"><path d="M15 185v-65q0-23 25-40 25 17 25 40v65Z"/><path d="M80 198v-68q0-19 20-34 20 15 20 34v68Z"/><path d="M360 198v-68q0-19 20-34 20 15 20 34v68Z"/><path d="M415 185v-65q0-23 25-40 25 17 25 40v65Z"/></g><path d="M0 63q240 86 480 0" fill="none" stroke="#664a32" stroke-width="3"/><g fill="#f7d484">'+Array.from({length:11},(_,i)=>'<circle cx="'+(20+i*44)+'" cy="'+(71+35*Math.sin(i*Math.PI/10))+'" r="5"/>').join('')+'</g>';
       return ('<svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#91beb8"/><stop offset="1" stop-color="#f5dfb1"/></linearGradient></defs>'+s+'</svg>').replaceAll('id="sky"','id="sky-'+id+'"').replaceAll('url(#sky)','url(#sky-'+id+')');
     }
-    const hero = '<svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="heroSky" x2="0" y2="1"><stop stop-color="#45878a"/><stop offset="1" stop-color="#e8c584"/></linearGradient></defs><rect width="480" height="240" rx="18" fill="url(#heroSky)"/>'+palette.sun+palette.desert+palette.pyramids+'<path d="M0 203q115-32 230-5t250-22v64H0Z" fill="#367b83"/><path d="M0 220q105-22 217 0t263-18" stroke="#9ac9bc" stroke-width="3" fill="none"/><g transform="translate(270 96) scale(.52)">'+palette.boat+'</g></svg>';
-    document.getElementById("hero-art").innerHTML = hero;
     const photoSources = {fayoum:52150,dinner:11735,felucca:25053,quad:349046,camel:349046,khan:388872};
     const labels = {
       en:{brand:"Cairo & Giza Tours",eyebrow:"Explore Egypt",title:"Discover Cairo & Giza",copy:"Six experiences around Cairo and Giza. Choose a trip and enquire directly on WhatsApp.",link:"Explore the trips ↓",section:"Choose an experience",sub:"Trips in and around Cairo and Giza",count:"6 experiences",book:"Book on WhatsApp",details:"View trip details →",photo:"Photo source: GetYourGuide",note:"Trips start in Cairo or Giza. Please contact us for prices, availability, meeting points and what is included. Travel from Luxor is not included in this listing.",footer:"Cairo & Giza Tours · Enquiries on WhatsApp"},
@@ -95,6 +96,9 @@
       document.documentElement.lang=lang;
       document.documentElement.dir=lang==="ar"?"rtl":"ltr";
       document.title=l.brand;
+      document.getElementById("hero-photo").alt=lang==="ar"?"غروب الشمس على النيل في القاهرة":"Sunset over the Nile in Cairo";
+      document.getElementById("hero-credit-label").textContent=lang==="ar"?"تصوير":"Photo";
+      document.getElementById("hero-crop-label").textContent=lang==="ar"?"مقتصة للعرض":"Cropped for display";
       const ids={"brand":"brand","eyebrow":"eyebrow","hero-title":"title","hero-copy":"copy","hero-link":"link","section-title":"section","section-copy":"sub","count":"count","note":"note","footer-text":"footer"};
       Object.entries(ids).forEach(([id,key])=>document.getElementById(id).textContent=l[key]);
       ["en","ar"].forEach(k=>document.getElementById(k).setAttribute("aria-pressed",String(k===lang)));
